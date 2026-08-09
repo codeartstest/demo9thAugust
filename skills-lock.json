@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "azure-devops-cli": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "skillPath": "skills/azure-devops-cli/SKILL.md",
+      "computedHash": "598a33d14dd669d454019feb080daeac1e361bfacde21dc3bd3382e8da283e64"
+    },
+    "skill-installer": {
+      "source": "CodeArtsAgent/CodeArtsSkills",
+      "sourceType": "github",
+      "skillPath": "skills/skill-installer/SKILL.md",
+      "computedHash": "c1c42f66fd2f87e2a3daf66be11c3bf8bdde75034c86bd87bf3bb46da77443f5"
+    }
+  }
+}
